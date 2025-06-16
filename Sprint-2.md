@@ -1,5 +1,3 @@
-# Sprint 2
-
 ## User Stories
 
 | User Story                                                                                                              | Person        | Weight |
